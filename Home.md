@@ -1,6 +1,6 @@
 Welcome to the Tempo wiki!
 
-# Table of Contents:
+# Table of Contents
 
 0. Getting started
 1. Model and Engine
