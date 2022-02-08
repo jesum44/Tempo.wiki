@@ -7,4 +7,4 @@ Welcome to the Tempo wiki!
 
 2. APIs and Controller
 3. View UIUX
-4. Team Roster
+4. [Team Roster](https://github.com/jesum44/Tempo/wiki/Team-Roster)
